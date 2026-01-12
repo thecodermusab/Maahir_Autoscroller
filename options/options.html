@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Options page">
+  <title>Maahir | Options</title>
+
+  <link rel="stylesheet" type="text/css" href="options.css" />
+  <script defer src="options.js"></script>
+</head>
+
+<body>
+  <main id="page">
+    <h1>
+      Maahir options
+    </h1>
+
+    <span id="status"></span>
+
+    <form>
+      <p>Here you can customize the auto scrolling step and speed.<br>
+        The page will scroll down by [step] pixels every [speed] milliseconds.</p>
+      <table cellspacing="0" cellpadding="0">
+        <tr>
+          <td>Step :</td>
+          <td>
+            <input type="number" id="step" min="1" required />
+          </td>
+          <td>px</td>
+        </tr>
+        <tr>
+          <td>Speed:</td>
+          <td>
+            <input type="number" id="fast" min="10" required />
+          </td>
+          <td>milliseconds</td>
+        </tr>
+      </table>
+
+      <button type="button" id="save">Save settings</button>
+
+      <br>
+
+      <div id="footer">
+        <p>Made by Maahir</p>
+      </div>
+    </form>
+  </main>
+
+</body>
+
+</html>
